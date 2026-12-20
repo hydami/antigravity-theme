@@ -3,5 +3,7 @@
   "displayName": "One Light · 迦勒底",
   "description": "保留原版 One Light 全部色系与代码高亮，叠加浅色黑白灰迦勒底（Chaldea）静态背景，以及锚定聊天框最右上沿的猫姬（Neco-Arc）敲电脑原动画桌宠。",
   "version": "1.4.0",
+  "author": "hydami",
+  "repository": "https://github.com/hydami/antigravity-theme",
   "logo": "assets/logo.png"
 }
