@@ -1,0 +1,52 @@
+{
+  "id": "chaldea-monochrome-light",
+  "label": "One Light · 迦勒底",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5F5F5",
+    "foreground": "#383A42",
+    "primary": "#4078F2",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#383A42",
+    "card": "#FFFFFFE6",
+    "cardBorder": "#383A4216",
+    "border": "#383A4212"
+  },
+  "syntax": {
+    "comment": "#848791",
+    "punctuation": "#383A42",
+    "property": "#E45649",
+    "deleted": "#E45649",
+    "inserted": "#50A14F",
+    "tag": "#E45649",
+    "constant": "#986801",
+    "number": "#986801",
+    "string": "#50A14F",
+    "attrName": "#986801",
+    "builtin": "#0184BC",
+    "operator": "#0184BC",
+    "variable": "#E45649",
+    "attrValue": "#50A14F",
+    "keyword": "#A626A4",
+    "function": "#4078F2",
+    "className": "#C18401",
+    "regex": "#0184BC"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.png",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/chat.png",
+      "rendering": "auto",
+      "opacity": 0.85
+    },
+    "chatColumn": {
+      "src": "assets/chat-pet-neco.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}
